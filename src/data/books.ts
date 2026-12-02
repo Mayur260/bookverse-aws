@@ -3,28 +3,28 @@ export interface Book {
   blurb: string; bg?: string; fg?: string; coverUrl?: string; publisher?: string; pages?: number;
   isbn?: string[]; subjects?: string[]; rating?: number; ratingsCount?: number;
 }
-// Mock data: public-domain classics. Covers are generated typographically (no external images).
+// Original sample catalogue. Covers are generated typographically (no external images).
 const raw: Omit<Book, "source">[] = [
-  { id: "pride-and-prejudice", title: "Pride and Prejudice", author: "Jane Austen", year: 1813, genre: "Classics", bg: "#783F46", fg: "#F8F6F1", blurb: "Elizabeth Bennet and Mr Darcy misjudge each other across the drawing rooms of Regency England, in a comedy of manners about money, marriage and first impressions." },
-  { id: "frankenstein", title: "Frankenstein", author: "Mary Shelley", year: 1818, genre: "Gothic", bg: "#24231F", fg: "#DDD5C8", blurb: "A young scientist gives life to a creature he then abandons. A novel about ambition, responsibility and loneliness." },
-  { id: "moby-dick", title: "Moby-Dick", author: "Herman Melville", year: 1851, genre: "Adventure", bg: "#DDD5C8", fg: "#24231F", blurb: "Captain Ahab pursues the white whale across the oceans while Ishmael narrates, digresses and watches the hunt turn to obsession." },
-  { id: "jane-eyre", title: "Jane Eyre", author: "Charlotte Brontë", year: 1847, genre: "Classics", bg: "#CFC5B7", fg: "#783F46", blurb: "An orphan becomes a governess at Thornfield Hall and has to decide what independence is worth." },
-  { id: "dracula", title: "Dracula", author: "Bram Stoker", year: 1897, genre: "Gothic", bg: "#5A2C33", fg: "#EAE5DC", blurb: "Told through letters and diary entries, a group of friends races to stop a count who has moved from Transylvania to London." },
-  { id: "dorian-gray", title: "The Picture of Dorian Gray", author: "Oscar Wilde", year: 1890, genre: "Gothic", bg: "#EAE5DC", fg: "#24231F", blurb: "A beautiful young man stays unchanged while his portrait takes on the marks of his choices." },
-  { id: "great-expectations", title: "Great Expectations", author: "Charles Dickens", year: 1861, genre: "Classics", bg: "#77766F", fg: "#F8F6F1", blurb: "Pip, a blacksmith's apprentice, receives a mysterious fortune and learns what it costs." },
-  { id: "wuthering-heights", title: "Wuthering Heights", author: "Emily Brontë", year: 1847, genre: "Gothic", bg: "#3A3732", fg: "#CFC5B7", blurb: "Two households on the Yorkshire moors are bound together by Heathcliff and Catherine's fierce, destructive attachment." },
-  { id: "the-odyssey", title: "The Odyssey", author: "Homer", genre: "Mythology", bg: "#783F46", fg: "#DDD5C8", blurb: "Odysseus spends ten years trying to reach Ithaca after the fall of Troy, while his family waits." },
-  { id: "meditations", title: "Meditations", author: "Marcus Aurelius", year: 180, genre: "Philosophy", bg: "#F8F6F1", fg: "#783F46", blurb: "Private notes written by a Roman emperor on duty, impermanence and how to meet each day." },
-  { id: "walden", title: "Walden", author: "Henry David Thoreau", year: 1854, genre: "Nature", bg: "#AAA49A", fg: "#24231F", blurb: "Two years in a cabin by a Massachusetts pond, and a case for living deliberately." },
-  { id: "alice", title: "Alice's Adventures in Wonderland", author: "Lewis Carroll", year: 1865, genre: "Fantasy", bg: "#EAE5DC", fg: "#783F46", blurb: "Alice follows a white rabbit down a hole into a world where logic and language keep slipping." }
+  { id: "lanterns-at-low-tide", title: "Lanterns at Low Tide", author: "Mira Bellweather", year: 2024, genre: "Classics", bg: "#783F46", fg: "#F8F6F1", blurb: "On a quiet island, a mapmaker discovers that the lights along the shore are guiding someone home." },
+  { id: "the-glass-garden", title: "The Glass Garden", author: "Rowan Ashford", year: 2022, genre: "Gothic", bg: "#24231F", fg: "#DDD5C8", blurb: "A botanist inherits a greenhouse where every plant seems to remember the family that left it behind." },
+  { id: "north-of-the-compass", title: "North of the Compass", author: "Elias Wren", year: 2021, genre: "Adventure", bg: "#DDD5C8", fg: "#24231F", blurb: "A runaway cartographer crosses uncharted seas to find the crew who vanished with his sister." },
+  { id: "a-house-for-the-rain", title: "A House for the Rain", author: "Nell Arden", year: 2023, genre: "Classics", bg: "#CFC5B7", fg: "#783F46", blurb: "Returning to her mountain village, Iona must decide whether to restore her family's old inn or let it go." },
+  { id: "the-hollow-bell", title: "The Hollow Bell", author: "Silas Crowe", year: 2020, genre: "Gothic", bg: "#5A2C33", fg: "#EAE5DC", blurb: "Each midnight, a bell rings from the abandoned chapel, though its tower has stood empty for a century." },
+  { id: "porcelain-summer", title: "Porcelain Summer", author: "Ada Finch", year: 2024, genre: "Gothic", bg: "#EAE5DC", fg: "#24231F", blurb: "An artist returns to the seaside studio where her mentor's unfinished portrait waits beneath a sheet." },
+  { id: "the-long-way-home", title: "The Long Way Home", author: "Theo March", year: 2019, genre: "Classics", bg: "#77766F", fg: "#F8F6F1", blurb: "A young baker inherits a train ticket and a list of strangers who once changed his grandfather's life." },
+  { id: "moorland-song", title: "Moorland Song", author: "Elowen Hart", year: 2022, genre: "Gothic", bg: "#3A3732", fg: "#CFC5B7", blurb: "Two neighboring families reckon with an old promise as storms gather over the moors." },
+  { id: "isles-of-the-sky", title: "Isles of the Sky", author: "Juniper Vale", year: 2023, genre: "Mythology", bg: "#783F46", fg: "#DDD5C8", blurb: "A young navigator follows a constellation said to lead to the floating islands of legend." },
+  { id: "notes-for-a-quieter-life", title: "Notes for a Quieter Life", author: "Arun Dev", year: 2021, genre: "Philosophy", bg: "#F8F6F1", fg: "#783F46", blurb: "A collection of reflections on attention, patience and finding room to think in a busy world." },
+  { id: "where-the-pines-begin", title: "Where the Pines Begin", author: "Willa Moss", year: 2018, genre: "Nature", bg: "#AAA49A", fg: "#24231F", blurb: "A field journal from a lakeside cabin, tracing the small changes that make a place feel like home." },
+  { id: "the-clockwork-fox", title: "The Clockwork Fox", author: "Pip Rowan", year: 2024, genre: "Fantasy", bg: "#EAE5DC", fg: "#783F46", blurb: "A curious apprentice follows a brass fox through a city where every clock keeps a different time." }
 ];
 export const books: Book[] = raw.map((b) => ({ ...b, source: "mock" as const }));
 export const genres = ["Classics", "Gothic", "Adventure", "Philosophy", "Nature", "Fantasy", "Mythology"];
 export const authors = [
-  { name: "Jane Austen", note: "Wrote six novels of social observation, from Sense and Sensibility to Persuasion." },
-  { name: "Mary Shelley", note: "Published Frankenstein at nineteen and helped define modern science fiction." },
-  { name: "Charlotte Brontë", note: "Author of Jane Eyre, and one of three novelist sisters from Haworth." },
-  { name: "Oscar Wilde", note: "Playwright, essayist and the author of one novel, Dorian Gray." }
+  { name: "Mira Bellweather", note: "Writes quiet mysteries about coastal towns, old maps and second chances." },
+  { name: "Rowan Ashford", note: "Creates atmospheric stories where houses and gardens keep their own secrets." },
+  { name: "Nell Arden", note: "Writes about close-knit communities, family history and the meaning of home." },
+  { name: "Juniper Vale", note: "Dreams up adventurous journeys through folklore-inspired worlds." }
 ];
 export const getBook = (id?: string) => books.find((b) => b.id === id);
 export const slug = (n: string) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");

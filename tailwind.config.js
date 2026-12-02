@@ -4,12 +4,30 @@ export default {
   theme: {
     extend: {
       colors: {
-        ivory: "#F8F6F1", ink: "#24231F", muted: "#77766F", subtle: "#AAA49A",
-        burgundy: "#783F46", sand: "#DDD5C8", beige: "#EAE5DC", taupe: "#CFC5B7"
+        obsidian: "#0D0F14",
+        surface: "#151821",
+        elevated: "#1D222E",
+        alabaster: "#F4F1EA",
+        pewter: "#9CA3AF",
+        ash: "#6B7280",
+        amber: {
+          DEFAULT: "#E59853",
+          glow: "#F3B678",
+          deep: "#C97834"
+        },
+        // Keep semantic aliases mapped to the new nocturnal palette
+        ivory: "#0D0F14",
+        ink: "#F4F1EA",
+        muted: "#9CA3AF",
+        subtle: "#6B7280",
+        burgundy: "#E59853",
+        sand: "#252A38",
+        beige: "#151821",
+        taupe: "#2C3242"
       },
       fontFamily: {
-        display: ['"Playfair Display"', "Georgia", "serif"],
-        sans: ["Inter", "system-ui", "sans-serif"]
+        display: ['"Fraunces"', "Georgia", "serif"],
+        sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"]
       }
     }
   },

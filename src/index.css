@@ -3,18 +3,59 @@
 @tailwind utilities;
 
 @layer base {
-  html { scroll-behavior: smooth; }
-  body { @apply bg-ivory font-sans text-ink antialiased; overflow-x: hidden; }
-  :focus-visible { outline: 2px solid #783F46; outline-offset: 3px; }
-  ::selection { background: #DDD5C8; }
-  @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-obsidian font-sans text-alabaster antialiased;
+    overflow-x: hidden;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(229, 152, 83, 0.08), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 0%, rgba(56, 72, 112, 0.12), transparent);
+  }
+  :focus-visible {
+    outline: 2px solid #E59853;
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: rgba(229, 152, 83, 0.28);
+    color: #F4F1EA;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      transition: none !important;
+      animation: none !important;
+      scroll-behavior: auto !important;
+    }
+  }
 }
+
 @layer components {
-  .btn { @apply inline-flex min-h-[44px] items-center justify-center gap-2 px-5 text-sm font-medium transition-colors; }
-  .btn-primary { @apply btn bg-burgundy text-ivory hover:bg-ink; }
-  .btn-ghost { @apply btn border border-ink/25 text-ink hover:border-burgundy hover:text-burgundy; }
-  .wrap { @apply mx-auto w-full max-w-[1280px] px-5 md:px-10; }
-  .h-section { @apply font-display text-3xl font-medium leading-tight tracking-tight md:text-4xl; }
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full px-6 text-sm font-semibold transition-all duration-200 active:scale-[0.98];
+  }
+  .btn-primary {
+    @apply btn bg-amber text-obsidian shadow-[0_6px_20px_-6px_rgba(229,152,83,0.6)] hover:bg-amber-glow;
+  }
+  .btn-ghost {
+    @apply btn border border-white/15 bg-white/[0.03] text-alabaster hover:border-amber/60 hover:bg-white/[0.07] hover:text-amber;
+  }
+  .card {
+    @apply rounded-2xl border border-white/10 bg-surface/90 backdrop-blur-sm;
+  }
+  .wrap {
+    @apply mx-auto w-full max-w-[1320px] px-5 md:px-10;
+  }
+  .h-section {
+    @apply font-display text-3xl font-semibold leading-tight tracking-tight text-alabaster md:text-4xl;
+  }
 }
-@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-.hero-rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+.hero-rise {
+  animation: rise .75s cubic-bezier(.2,.7,.2,1) both;
+}
